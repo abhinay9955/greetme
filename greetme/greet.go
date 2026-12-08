@@ -1,4 +1,4 @@
-package greet
+package greetme
 
 import "math/rand/v2"
 
